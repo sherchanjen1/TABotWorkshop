@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlmodel
+bcrypt
+python-jose[cryptography]
+python-dotenv
+sqlmodel
+psycopg2
+passlib
