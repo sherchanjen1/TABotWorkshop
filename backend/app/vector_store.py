@@ -7,7 +7,7 @@ import hashlib
 
 # Initialize Qdrant client and embedding model
 qdrant = QdrantClient(host="localhost", port=6333)
-model = SentenceTransformer("all-MiniLM-L6-v2")  # Use better model if needed
+model = SentenceTrnsformer("all-MiniLM-L6-v2")  # Use better model if needed
 
 VECTOR_DIM = 384  # Dimension for all-MiniLM-L6-v2
 

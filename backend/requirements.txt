@@ -7,3 +7,9 @@ python-dotenv
 sqlmodel
 psycopg2
 passlib
+openai
+python-multipart
+PyMuPDF
+qdrant-client
+sentence-transformers
+requests
